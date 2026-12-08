@@ -15,7 +15,7 @@ jobs:
       pages: write
       id-token: write
       attestations: write
-    uses: Frozik/portfolio/.github/workflows/vault-release.yml@0c197ab3e10866837de8bed9d63aa284f00b564f # v2.57.3
+    uses: Frozik/portfolio/.github/workflows/vault-release.yml@0e849dba9faa0d6ffe23b6b1d572b7fd9d3e795b # v2.61.1
     # The APK's signing key: only the monorepo workflow's `sign` job, in the `release` environment, reads it.
     # Named, not `inherit`: inherit passes nothing to a workflow of another owner (Frozik, not this org).
     secrets:
